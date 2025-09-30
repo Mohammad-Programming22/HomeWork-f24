@@ -1,0 +1,8 @@
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\obj\Debug\Student-Project.csproj.AssemblyReference.cache
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\obj\Debug\Student-Project.csproj.CoreCompileInputs.cache
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\bin\Debug\Student-Project.exe.config
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\bin\Debug\Student-Project.exe
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\bin\Debug\Student-Project.pdb
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\obj\Debug\Student-Project.exe
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\obj\Debug\Student-Project.pdb
+C:\Project_HW_TICIPG203\Student-Project\Student-Project\obj\Debug\Student-Project.exe.config

@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Project_HW_TICIPG203\\Student-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|C:\\Project_HW_TICIPG203\\Student-Project\\student-project\\core\\schoolstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\core\\schoolstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|c:\\project_hw_ticipg203\\student-project\\student-project\\screens\\findstudentscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\screens\\findstudentscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|C:\\Project_HW_TICIPG203\\Student-Project\\student-project\\screens\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\screens\\mainscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|c:\\project_hw_ticipg203\\student-project\\student-project\\interfaces\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\interfaces\\istudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|c:\\project_hw_ticipg203\\student-project\\student-project\\interfaces\\idataoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\interfaces\\idataoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|C:\\Project_HW_TICIPG203\\Student-Project\\student-project\\screens\\addnewstudentscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\screens\\addnewstudentscreen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|C:\\Project_HW_TICIPG203\\Student-Project\\student-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EABACFD2-B542-4415-95F7-168C4594ABF0}|Student-Project\\Student-Project.csproj|solutionrelative:student-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStudent.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Interfaces\\IStudent.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Interfaces\\IStudent.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Interfaces\\IStudent.cs",
+              "RelativeToolTip": "Student-Project\\Interfaces\\IStudent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:41:00.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FindStudentScreen.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\FindStudentScreen.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Screens\\FindStudentScreen.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\FindStudentScreen.cs",
+              "RelativeToolTip": "Student-Project\\Screens\\FindStudentScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:07:56.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainScreen.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\MainScreen.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Screens\\MainScreen.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\MainScreen.cs",
+              "RelativeToolTip": "Student-Project\\Screens\\MainScreen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:51:47.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchoolStudent.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Core\\SchoolStudent.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Core\\SchoolStudent.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Core\\SchoolStudent.cs*",
+              "RelativeToolTip": "Student-Project\\Core\\SchoolStudent.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:52:36.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDataOperations.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Interfaces\\IDataOperations.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Interfaces\\IDataOperations.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Interfaces\\IDataOperations.cs*",
+              "RelativeToolTip": "Student-Project\\Interfaces\\IDataOperations.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T07:36:44.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddNewStudentScreen.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\AddNewStudentScreen.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Screens\\AddNewStudentScreen.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Screens\\AddNewStudentScreen.cs",
+              "RelativeToolTip": "Student-Project\\Screens\\AddNewStudentScreen.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:47:55.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Program.cs",
+              "RelativeDocumentMoniker": "Student-Project\\Program.cs",
+              "ToolTip": "C:\\Project_HW_TICIPG203\\Student-Project\\Student-Project\\Program.cs",
+              "RelativeToolTip": "Student-Project\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:47:21.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
